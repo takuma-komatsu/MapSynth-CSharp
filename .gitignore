@@ -1,0 +1,6 @@
+tmp/
+artifacts/
+**/bin/
+**/obj/
+.godot/
+.vs/

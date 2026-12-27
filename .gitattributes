@@ -1,0 +1,5 @@
+.gitignore text eol=crlf
+# Preserve the upstream license byte for byte, including the space on line 38.
+LICENSE -text whitespace=-blank-at-eol
+tests/fixtures/*.bin binary
+tests/fixtures/vectors.txt text eol=lf
